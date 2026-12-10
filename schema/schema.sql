@@ -93,3 +93,10 @@ on conflict (key) do nothing;
 -- ===== Seed: initial player state =====
 insert into player_state (user_id, lives, points, total_invested, gains, streak_days)
 values (gen_random_uuid(), 5, 0, 0, 0, 0);
+
+-- ===== Grant API roles access (REQUIRED for new Supabase projects) =====
+grant usage on schema public to anon, authenticated, service_role;
+grant all on all tables in schema public to anon, authenticated, service_role;
+grant all on all sequences in schema public to anon, authenticated, service_role;
+alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
