@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --mario-blue: #5c94fc;
+  --mario-red: #e52521;
+  --mario-yellow: #f8d800;
+  --mario-green: #00a800;
+}
+
+body {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* Super-Mario HUD */
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  background: linear-gradient(180deg, #5c94fc, #3b6fd4);
+  border-bottom: 4px solid #e52521;
+  border-radius: 14px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.2);
+}
+
+.hud-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.35);
+}
+
+.hud-hearts {
+  display: flex;
+  gap: 2px;
+}
+
+.heart {
+  font-size: 1.1rem;
+}
+
+.heart--empty {
+  opacity: 0.35;
+}
+
+.hud-num {
+  font-size: 1.2rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Cards */
+.card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #fff;
+}
+
+/* Mario accent helper */
+.bg-mario-red {
+  background-color: #e52521;
+}
