@@ -72,3 +72,32 @@ body {
 .bg-mario-red {
   background-color: #e52521;
 }
+
+/* Form inputs + button */
+.input {
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  color: #f5f5f5;
+  font-size: 0.875rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #e52521;
+}
+
+.btn {
+  background: #e52521;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #c91f1c;
+}

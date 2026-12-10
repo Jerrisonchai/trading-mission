@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Hud } from '@/components/Hud';
 import { Checklist } from '@/components/Checklist';
+import { MyTown } from '@/components/MyTown';
 
 type Tab = 'checklist' | 'mytown' | 'empire';
 
@@ -54,15 +55,6 @@ export default function Home() {
         {tab === 'empire' && <TheEmpire />}
       </main>
     </div>
-  );
-}
-
-function MyTown() {
-  return (
-    <section className="card">
-      <h2 className="section-title">🏘️ MyTown</h2>
-      <p className="text-zinc-400 text-sm">Your holdings will appear here (Phase 5).</p>
-    </section>
   );
 }
 
